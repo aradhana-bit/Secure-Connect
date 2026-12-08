@@ -16,6 +16,8 @@
 
 </div>
 
+**Deployment status:** Pending environment setup. The Render service needs `MONGODB_URI` and `JWT_SECRET` before the API can start safely. No live URL is published yet.
+
 ---
 
 ## Overview
