@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="Secure-Connect — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Secure-Connect
 
 **A backend communication platform combining authentication, protected APIs, MongoDB, and real-time messaging.**
