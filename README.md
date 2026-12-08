@@ -4,7 +4,7 @@
 
 **A backend communication platform combining authentication, protected APIs, MongoDB, and real-time messaging.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/SECURE%20CONNECT-0891B2?style=for-the-badge" alt="Secure-Connect theme" />
 
 [Repository](https://github.com/aradhana-bit/Secure-Connect) · [GitHub Profile](https://github.com/aradhana-bit)
 
